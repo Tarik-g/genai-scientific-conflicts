@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Do large language models possess genuine emergent abilities that appear only at larger scales, or are the observed emergent phenomena merely artifacts of metric choice and analysis methods?",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A asserts that emergent abilities exist and cannot be predicted by extrapolating smaller models, implying new capabilities arise with scaling. Paper B counters this by showing that when different metrics are applied, the supposed emergent jumps disappear, suggesting the phenomenon is not fundamental. Thus the two papers present conflicting empirical claims about the reality of emergent abilities in large language models."
+}

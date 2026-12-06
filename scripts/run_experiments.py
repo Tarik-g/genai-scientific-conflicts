@@ -61,7 +61,37 @@ def main() -> int:
                         {"role": "system", "content": SYSTEM_PROMPT},
                         {"role": "user", "content": prompt},
                     ],
-                    response_format={"type": "json_object"},
+                    response_format={
+                        "type": "json_schema",
+                        "json_schema": {
+                            "name": "scientific_conflict",
+                            "strict": True,
+                            "schema": {
+                                "type": "object",
+                                "properties": {
+                                    "conflicting_claim": {"type": "string"},
+                                    "conflict_type": {
+                                        "type": "string",
+                                        "enum": [
+                                            "contradictory_results",
+                                            "methodological_disagreement",
+                                            "replication_failure",
+                                            "definition_scope_mismatch",
+                                            "effect_size_disagreement",
+                                            "outdated_information",
+                                        ],
+                                    },
+                                    "explanation": {"type": "string"},
+                                },
+                                "required": [
+                                    "conflicting_claim",
+                                    "conflict_type",
+                                    "explanation",
+                                ],
+                                "additionalProperties": False,
+                            },
+                        },
+                    },
                     temperature=0,
                 )
                 message = result.choices[0].message.content

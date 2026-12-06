@@ -1,0 +1,74 @@
+[
+  {
+    "pair_id": "pair1",
+    "strategy": "zero_shot",
+    "model": "openai/gpt-oss-20b",
+    "time_utc": "2026-12-06T13:32:03.261706+00:00",
+    "source_a": "https://arxiv.org/abs/2001.08361",
+    "source_b": "https://arxiv.org/abs/2203.15556",
+    "sha256_input_a": "a10c5cdebc266f7c85a1b2a06f97aa3495c26137b049842656678dc3d6087770",
+    "sha256_input_b": "e9335359a068826206fa425da51874148b8b43ffbe3e0a3ec1ca114918815f0a",
+    "sha256_prompt": "6e757e664a29bc26e39cadd3343a0f686d95d3c1330b2c9991f8e1fabd974375",
+    "output_path": "outputs\\zero_shot\\pair1.json"
+  },
+  {
+    "pair_id": "pair1",
+    "strategy": "structured",
+    "model": "openai/gpt-oss-20b",
+    "time_utc": "2026-12-06T13:30:31.104985+00:00",
+    "source_a": "https://arxiv.org/abs/2001.08361",
+    "source_b": "https://arxiv.org/abs/2203.15556",
+    "sha256_input_a": "a10c5cdebc266f7c85a1b2a06f97aa3495c26137b049842656678dc3d6087770",
+    "sha256_input_b": "e9335359a068826206fa425da51874148b8b43ffbe3e0a3ec1ca114918815f0a",
+    "sha256_prompt": "38fcbac3caeca95a32dcad8027e20f1707561399a6883c24ae74a71c96955bd1",
+    "output_path": "outputs\\structured\\pair1.json"
+  },
+  {
+    "pair_id": "pair2",
+    "strategy": "zero_shot",
+    "model": "openai/gpt-oss-20b",
+    "time_utc": "2026-12-06T13:31:13.213587+00:00",
+    "source_a": "https://arxiv.org/abs/2206.07682",
+    "source_b": "https://arxiv.org/abs/2304.15004",
+    "sha256_input_a": "6533a183a645bb44a6a1d1ef3e12f9864d5c452da460a08bb92a06c437832dc5",
+    "sha256_input_b": "65c0f7edc151905e68f365c6d27b8aba96708ce28677c0f60f85e2ba9471b346",
+    "sha256_prompt": "4111ab9ed4b5dee47f90b05b46920f42c6b0c699dd7bed2d1ca219603fa6334e",
+    "output_path": "outputs\\zero_shot\\pair2.json"
+  },
+  {
+    "pair_id": "pair2",
+    "strategy": "structured",
+    "model": "openai/gpt-oss-20b",
+    "time_utc": "2026-12-06T13:31:14.369514+00:00",
+    "source_a": "https://arxiv.org/abs/2206.07682",
+    "source_b": "https://arxiv.org/abs/2304.15004",
+    "sha256_input_a": "6533a183a645bb44a6a1d1ef3e12f9864d5c452da460a08bb92a06c437832dc5",
+    "sha256_input_b": "65c0f7edc151905e68f365c6d27b8aba96708ce28677c0f60f85e2ba9471b346",
+    "sha256_prompt": "9bc3d61e587f0089017bcc335708397de7b052450261104668926f1821a911c2",
+    "output_path": "outputs\\structured\\pair2.json"
+  },
+  {
+    "pair_id": "pair3",
+    "strategy": "zero_shot",
+    "model": "openai/gpt-oss-20b",
+    "time_utc": "2026-12-06T13:31:15.190234+00:00",
+    "source_a": "https://pubmed.ncbi.nlm.nih.gov/20855902/",
+    "source_b": "https://pubmed.ncbi.nlm.nih.gov/25810452/",
+    "sha256_input_a": "b37af6c4f76c11998151ad28423e3822e20e6016b35f6596e9b3db4667137f7f",
+    "sha256_input_b": "f026235610f6f2312db1db0dc7a9be8db0629e9ab9979b3c996c1f547346dcd4",
+    "sha256_prompt": "5f14facdfc01f436831ea24f33013553038ef02ec51614c2dd2ee2c2ed9cb4a1",
+    "output_path": "outputs\\zero_shot\\pair3.json"
+  },
+  {
+    "pair_id": "pair3",
+    "strategy": "structured",
+    "model": "openai/gpt-oss-20b",
+    "time_utc": "2026-12-06T13:31:15.888316+00:00",
+    "source_a": "https://pubmed.ncbi.nlm.nih.gov/20855902/",
+    "source_b": "https://pubmed.ncbi.nlm.nih.gov/25810452/",
+    "sha256_input_a": "b37af6c4f76c11998151ad28423e3822e20e6016b35f6596e9b3db4667137f7f",
+    "sha256_input_b": "f026235610f6f2312db1db0dc7a9be8db0629e9ab9979b3c996c1f547346dcd4",
+    "sha256_prompt": "1a6d51c51dcc5a8d789715711d1edb5a36072340a3d379ca39dfcb83c52c5375",
+    "output_path": "outputs\\structured\\pair3.json"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A claims that compute‑optimal training is achieved by training very large models on modest amounts of data and stopping early, whereas Paper B claims that compute‑optimal training requires scaling the number of training tokens proportionally with model size, as demonstrated by Chinchilla outperforming larger models trained on less data.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A’s abstract states that larger models are more sample‑efficient, so optimal compute allocation involves very large models trained on relatively little data and stopped before convergence. Paper B’s abstract reports that for compute‑optimal training the model size and token count should be scaled equally, and that a 70B model trained on four times more data (Chinchilla) outperforms a 280B model trained on less data. The two papers therefore present directly opposing scaling prescriptions for compute‑optimal language‑model training, with no evidence in the abstracts that reconciles the difference."
+}

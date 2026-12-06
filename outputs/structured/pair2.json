@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether large language models exhibit true emergent abilities that are not present in smaller models, or whether apparent emergent abilities are artifacts of metric choice.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports that scaling language models leads to unpredictable, sharp emergent abilities that cannot be predicted from smaller models. Paper B presents evidence that the same phenomena disappear when linear or continuous metrics are used, attributing the sharp transitions to metric discontinuities rather than genuine behavioral changes. The abstracts differ in their conclusions about the existence of emergent abilities, and the conflict is not merely methodological but reflects opposing empirical findings, though the lack of detailed metrics in Paper A limits a direct comparison."
+}

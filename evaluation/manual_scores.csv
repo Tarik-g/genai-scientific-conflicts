@@ -1,0 +1,7 @@
+pair_id,strategy,conflict_type_correct,conflicting_claim_correct,explanation_score_1_to_5,notes
+pair1,zero_shot,no,yes,4,Correct compute-allocation disagreement; classification is contradictory_results rather than methodological_disagreement.
+pair1,structured,no,yes,4,Detailed comparison of the scale-vs-data prescriptions; still treats methodological differences as a direct contradiction.
+pair2,zero_shot,no,yes,3,"Identifies metric-based dispute, but suggests Paper B disproves emergent behavior categorically; gold label is methodological_disagreement."
+pair2,structured,no,yes,4,Notes limited direct comparability; recognizes metric effects but still assigns contradictory_results.
+pair3,zero_shot,no,yes,4,Correctly distinguishes hormonal/risk outcomes from replicated subjective power; misses replication_failure label.
+pair3,structured,no,partial,3,Main claim incorrectly says cortisol increases; explanation correctly says cortisol decreases. Also misses replication_failure classification.

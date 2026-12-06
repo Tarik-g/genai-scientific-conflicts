@@ -1,7 +1,0 @@
-pair_id,strategy,conflict_type_correct,conflicting_claim_correct,explanation_score_1_to_5,notes
-pair1,zero_shot,,,,
-pair1,structured,,,,
-pair2,zero_shot,,,,
-pair2,structured,,,,
-pair3,zero_shot,,,,
-pair3,structured,,,,

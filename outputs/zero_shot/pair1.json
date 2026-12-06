@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A claims that for compute‑efficient training, very large models should be trained on relatively modest amounts of data and stopped early, whereas Paper B claims that compute‑optimal training requires scaling the number of training tokens proportionally with model size (doubling tokens for each doubling of parameters).",
+  "conflict_type": "contradictory_results",
+  "explanation": "Both papers address compute‑optimal training of language models but reach opposite conclusions about data scaling. Paper A’s scaling laws suggest larger models are more sample‑efficient, so less data is needed per parameter. Paper B’s empirical study finds that under‑trained large models can be improved by increasing data proportionally to model size, implying more data is required. The conflicting claims represent contradictory results regarding the optimal data‑to‑model‑size ratio for compute‑efficient training."
+}
