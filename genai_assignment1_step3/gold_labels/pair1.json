@@ -1,0 +1,21 @@
+{
+  "pair_id": "tarik-pair1",
+  "domain": "computer science / NLP",
+  "paper_a": {
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": "Jared Kaplan et al.",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2001.08361"
+  },
+  "paper_b": {
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Jordan Hoffmann et al.",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2203.15556"
+  },
+  "conflicting_claim": "With a fixed language-model training-compute budget, should optimal model parameter count be scaled much faster than the amount of training data?",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 6.1, Figure 14 and Equation (6.1), printed page 16: Kaplan et al. estimate compute-optimal parameter scaling N ∝ C^0.73. The Figure 14 caption states that for a 10× increase in compute, the optimal model grows by roughly 5× while the number of examples processed grows by only about 2×.",
+  "evidence_b": "Section 3.4 (Optimal model scaling), Figures 1 and 4, and Table 2: Hoffmann et al. estimate that optimal model size and training tokens increase in approximately equal proportions with training compute. Their 70B-parameter Chinchilla model trained on 1.4T tokens outperforms the larger Gopher model at roughly equal compute (Section 4).",
+  "explanation": "Both papers agree that additional model parameters and training data can improve language-model performance. They disagree on the compute-optimal allocation between them: Kaplan et al. prioritize increasing parameters, whereas Hoffmann et al. find that data and parameter counts should grow approximately equally. The latter re-examine training-compute allocation with different experiments and optimization assumptions. This is a methodological and quantitative disagreement rather than opposite conclusions about whether scaling helps."
+}

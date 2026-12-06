@@ -1,0 +1,21 @@
+{
+  "pair_id": "tarik-pair2",
+  "domain": "computer science / NLP",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Jason Wei et al.",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.15004"
+  },
+  "conflicting_claim": "Do sudden increases in benchmark accuracy at large language-model scales reflect intrinsic, unpredictable emergent abilities, or are many of these apparent discontinuities produced by evaluation metrics?",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Abstract and Section 3, Figure 2 (eight few-shot tasks, including modular arithmetic, word unscrambling, and multi-task NLU): Wei et al. define emergent abilities as near-random performance at smaller scales followed by substantial gains at larger scales, which cannot be predicted by extrapolating small-scale trends.",
+  "evidence_b": "Abstract and Section 2, Figure 2: Schaeffer et al. show mathematically that smooth improvements in per-token prediction can look abrupt under nonlinear or discontinuous metrics (e.g., exact-match accuracy or multiple-choice grade), while continuous metrics (e.g., token edit distance or Brier score) show smoother trends. Their analyses of GPT-family models and BIG-Bench examine this metric sensitivity.",
+  "explanation": "Wei et al. present examples of abilities whose reported benchmark scores rise abruptly once a model reaches a sufficiently large scale. Schaeffer et al. argue that many such sudden transitions arise from the choice of metric and limited measurement resolution rather than an abrupt change in underlying model capability. The conflict is about how to interpret and measure scaling behavior; Schaeffer et al. do not prove that no emergent behavior can ever exist."
+}

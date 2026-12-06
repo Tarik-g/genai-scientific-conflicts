@@ -1,0 +1,21 @@
+Analyze the scientific relationship between the following two papers using *only* their abstracts.
+
+PAPER A TITLE: {title_a}
+PAPER A ABSTRACT:
+{abstract_a}
+
+PAPER B TITLE: {title_b}
+PAPER B ABSTRACT:
+{abstract_b}
+
+Use this evidence-focused procedure:
+1. Identify the scientific question common to both papers.
+2. Compare their reported findings and conclusions.
+3. Distinguish a direct contradiction from differences in methods, measurement, population, or scope.
+4. Identify the most defensible conflict category, including any limitation that prevents a direct comparison.
+5. Report only the final result as JSON. Do not write a separate analysis, list, or commentary.
+
+JSON fields (exactly):
+- "conflicting_claim": a specific main scientific disagreement or contested claim;
+- "conflict_type": one category from the permitted list;
+- "explanation": 2–4 sentences explaining both sides, the evidence available in these abstracts, and any relevant limitations. Do not invent details missing from the abstracts.

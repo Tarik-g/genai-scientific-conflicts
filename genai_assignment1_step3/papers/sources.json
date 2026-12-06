@@ -1,0 +1,44 @@
+{
+  "pair1": {
+    "paper_a": {
+      "arxiv_id": "2001.08361",
+      "abstract_url": "https://arxiv.org/abs/2001.08361",
+      "pdf_url": "https://arxiv.org/pdf/2001.08361",
+      "title": "Scaling Laws for Neural Language Models"
+    },
+    "paper_b": {
+      "arxiv_id": "2203.15556",
+      "abstract_url": "https://arxiv.org/abs/2203.15556",
+      "pdf_url": "https://arxiv.org/pdf/2203.15556",
+      "title": "Training Compute-Optimal Large Language Models"
+    }
+  },
+  "pair2": {
+    "paper_a": {
+      "arxiv_id": "2206.07682",
+      "abstract_url": "https://arxiv.org/abs/2206.07682",
+      "pdf_url": "https://arxiv.org/pdf/2206.07682",
+      "title": "Emergent Abilities of Large Language Models"
+    },
+    "paper_b": {
+      "arxiv_id": "2304.15004",
+      "abstract_url": "https://arxiv.org/abs/2304.15004",
+      "pdf_url": "https://arxiv.org/pdf/2304.15004",
+      "title": "Are Emergent Abilities of Large Language Models a Mirage?"
+    }
+  },
+  "pair3": {
+    "paper_a": {
+      "pubmed_id": "20855902",
+      "abstract_url": "https://pubmed.ncbi.nlm.nih.gov/20855902/",
+      "pdf_url": "https://www2.psych.purdue.edu/~gfrancis/Classes/PSY392/CarneyEtAl2010.pdf",
+      "title": "Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance"
+    },
+    "paper_b": {
+      "pubmed_id": "25810452",
+      "abstract_url": "https://pubmed.ncbi.nlm.nih.gov/25810452/",
+      "pdf_url": "https://www.zne.uzh.ch/dam/jcr:e5fc4c3c-d50e-4aa9-96ab-4389e426d20d/Psychological%20Science-2015-Ranehill-0956797614553946.pdf",
+      "title": "Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women"
+    }
+  }
+}

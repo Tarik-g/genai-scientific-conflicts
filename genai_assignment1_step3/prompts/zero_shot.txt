@@ -1,0 +1,14 @@
+Compare the following two scientific research paper abstracts. Identify their main substantive scientific disagreement.
+
+PAPER A TITLE: {title_a}
+PAPER A ABSTRACT:
+{abstract_a}
+
+PAPER B TITLE: {title_b}
+PAPER B ABSTRACT:
+{abstract_b}
+
+Return only a JSON object with exactly three fields:
+- "conflicting_claim": a clear statement of the central claim or question on which the papers differ;
+- "conflict_type": one category from the permitted list;
+- "explanation": 2–4 sentences explaining the disagreement based strictly on the supplied abstracts.
