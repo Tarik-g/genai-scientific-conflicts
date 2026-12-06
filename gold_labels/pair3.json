@@ -1,0 +1,21 @@
+{
+  "pair_id": "tarik-pair3",
+  "domain": "psychology / behavioral science",
+  "paper_a": {
+    "title": "Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance",
+    "authors": "Dana R. Carney, Amy J. C. Cuddy, Andy J. Yap",
+    "year": 2010,
+    "doi_or_url": "https://doi.org/10.1177/0956797610383437"
+  },
+  "paper_b": {
+    "title": "Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women",
+    "authors": "Eva Ranehill, Anna Dreber, Magnus Johannesson, Susanne Leiberg, Sunhae Sul, Roberto A. Weber",
+    "year": 2015,
+    "doi_or_url": "https://doi.org/10.1177/0956797614553946"
+  },
+  "conflicting_claim": "Does briefly adopting high-power body postures, rather than low-power postures, change testosterone, cortisol, and financial risk-taking behavior?",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Abstract, Method and Results sections: the randomized study used 42 participants and reported that high-power poses increased testosterone, decreased cortisol, and increased risk tolerance and subjective feelings of power compared with low-power poses.",
+  "evidence_b": "Abstract and Results section, Figure 1: a conceptual replication with N=200, an experimenter blind to condition, reported no significant difference in risk taking in the gain domain (p=.215), testosterone change (p=.162), or cortisol change (p=.272). It did find higher self-reported feelings of power (p=.017). Discussion explicitly notes that small methodological differences could affect the results.",
+  "explanation": "Carney et al. reported endocrine and risk-taking effects after brief power poses, whereas Ranehill et al. did not reproduce those effects in a larger, partly modified conceptual replication. Both studies did find an effect on self-reported feelings of power, so it would be incorrect to label every outcome a failed replication. Possible explanations include sampling variation and protocol differences; these findings alone do not establish which explanation is definitive."
+}
